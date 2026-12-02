@@ -1,0 +1,94 @@
+{
+  "review_date": "2026-12-02",
+  "review_method": "Static source inspection and AST parsing; selected archived screenshots visually checked",
+  "python_files_parsed": 19,
+  "suite_count": 16,
+  "test_methods": 111,
+  "archived_pngs": 205,
+  "jenkins_reporting_suite_count": 7,
+  "browser_tests_run_during_review": false,
+  "live_jenkins_result_verified": false,
+  "implementation_refactored": false,
+  "suites": [
+    {
+      "module": "test_account_activity.py",
+      "suite": "TestAccountActivity",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_account_statement.py",
+      "suite": "TestAccountStatement",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_billpay.py",
+      "suite": "TestBillPay",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_find_transactions.py",
+      "suite": "TestFindTransactions",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_forgot_login.py",
+      "suite": "TestForgotLoginInfo",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_logout.py",
+      "suite": "TestLogout",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_navigation.py",
+      "suite": "TestNavigationMenu",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_request_loan.py",
+      "suite": "TestRequestLoan",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_selenium1.py",
+      "suite": "TestRegistration",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_selenium2.py",
+      "suite": "TestLogin",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_selenium3.py",
+      "suite": "TestOpenAccount",
+      "defined_methods": 6
+    },
+    {
+      "module": "test_selenium4.py",
+      "suite": "TestTransferFunds",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_selenium5.py",
+      "suite": "TestAccountsOverview",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_selenium6.py",
+      "suite": "TestAdminPage",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_selenium7.py",
+      "suite": "TestCustomerCare",
+      "defined_methods": 7
+    },
+    {
+      "module": "test_update_contact.py",
+      "suite": "TestUpdateContactInfo",
+      "defined_methods": 7
+    }
+  ]
+}

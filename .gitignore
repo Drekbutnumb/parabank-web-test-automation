@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py
+*.pyc
+*.tar
+*.zip
+*.log
+Jenkinsfile
+test_report.html
